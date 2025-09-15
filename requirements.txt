@@ -1,0 +1,7 @@
+streamlit
+pandas
+akshare
+sqlalchemy
+pymysql
+plotly
+numpy<2
